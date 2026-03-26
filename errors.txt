@@ -1,0 +1,24 @@
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated
+ERROR: error(#272) Implicit version number 110 not supported by GL3 forward compatible context
+ERROR: error(#273) 1 compilation errors.  No code generated

@@ -1,0 +1,5 @@
+ERROR: error(#273) 1 compilation errors.  No code generated
+
+
+shader .\shaders\render.fs:
+Shader error!
